@@ -1,0 +1,6 @@
+Занятие 14. 25.02.2026: https://github.com/DmitriiOrel/lecture13-etln-colab-trading
+Занятие 15. 27.02.2026: https://github.com/DmitriiOrel/lecture14-cnn-lstm-trading
+Занятие 16. 02.03.2026: https://github.com/DmitriiOrel/lecture15-zscore-graph-trading/blob/main/README.md
+Занятие 17. 06.03.2026: https://github.com/DmitriiOrel/lecture16
+Занятие 18. 11.03.2026: https://github.com/DmitriiOrel/lecture17/blob/master/README.md
+Занятие 19. 13.03.2026: https://github.com/DmitriiOrel/lecture17_1
